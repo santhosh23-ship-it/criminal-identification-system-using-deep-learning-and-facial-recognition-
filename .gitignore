@@ -1,0 +1,120 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Flask
+instance/
+.webassets-cache
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.txt
+*.bak
+
+# Image processing and ML models
+trainer/
+trainer1/
+*.yml
+*.hdf5
+*.pt
+*.pth
+*.pkl
+*.model
+
+# Uploaded files and generated content
+static/upload/
+static/faces/
+static/frame/
+static/process1/
+static/process2/
+static/process3/
+static/detect/
+static/photo/
+static/test/
+static/video/
+dataset/
+getimg.jpg
+
+# Configuration files with sensitive data
+config.py
+settings.py
+.env
+.env.local
+.env.production
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# OpenCV and ML libraries cache
+.opencv/
+.cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Database credentials and sensitive info
+*.pem
+*.key
+credentials/
+secrets/
+
+# Video files
+*.avi
+*.mp4
+*.mov
+*.wmv
+*.flv
+
+# Large image datasets
+*.zip
+*.tar.gz
+*.rar
